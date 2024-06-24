@@ -2,7 +2,7 @@ package bank;
 
 public class Account {
 
-  private int id;
+  private int idi;
   private String type;
   private double balance;
 
