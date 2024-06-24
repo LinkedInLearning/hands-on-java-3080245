@@ -2,7 +2,7 @@ package bank;
 
 public class Customer {
 
-  private int id;
+  private int i;
   private String name;
   private String username;
   private String password;
